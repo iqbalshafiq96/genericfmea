@@ -1,0 +1,15 @@
+functional_location,description,plant_unit,section_system,equipment_class,equipment_type,function,mtbf_hrs,production_impact_hrs,monitoring
+PLT1-U100-P-101A,Feed pump A,Unit 100 Crude feed,Feed transfer,PU,CE,Transfer feed to unit at design flow and head,6500,36,continuous_cm
+PLT1-U100-P-101B,Feed pump B (standby),Unit 100 Crude feed,Feed transfer,PU,CE,Standby transfer of feed on demand,12000,4,none
+PLT1-U100-PM-101A,Feed pump A motor,Unit 100 Crude feed,Feed transfer,EM,AC,Drive feed pump A at rated speed,30000,36,periodic_cm
+PLT1-U200-K-201,Recycle gas compressor,Unit 200 Reactor,Recycle gas,CO,CE,Circulate recycle gas at design rate,4000,240,continuous_cm
+PLT1-U200-KT-201,Compressor steam turbine driver,Unit 200 Reactor,Recycle gas,ST,MS,Drive recycle gas compressor,9000,240,continuous_cm
+PLT1-U200-E-202,Reactor effluent cooler,Unit 200 Reactor,Effluent cooling,HE,ST,Cool reactor effluent to separator temperature,45000,72,periodic_cm
+PLT1-U200-V-203,HP separator,Unit 200 Reactor,Separation,VE,SE,Separate gas and liquid phases at design pressure,150000,720,none
+PLT1-U200-XV-204,Separator outlet shutdown valve,Unit 200 Reactor,Separation,VA,BA,Isolate separator liquid outlet on demand,25000,12,none
+PLT1-U200-PT-205,Separator pressure transmitter,Unit 200 Reactor,Separation,IP,PS,Measure separator pressure for control and trip,60000,8,none
+PLT1-U300-GT-301,Power generation gas turbine,Unit 300 Utilities,Power generation,GT,IN,Generate site electrical power,3000,96,continuous_cm
+PLT1-U300-TR-302,Main power transformer,Unit 300 Utilities,Power distribution,PT,OT,Step down voltage to plant distribution,200000,168,periodic_cm
+PLT1-U300-GD-303,Compressor shelter gas detector,Unit 300 Utilities,Fire and gas,FG,AB,Detect hydrocarbon gas release,40000,2,none
+PLT1-U300-CLU-304,Unit ESD logic solver,Unit 300 Utilities,Safety system,CL,LC,Execute shutdown logic on demand,80000,24,none
+PLT1-U400-TK-401,Product storage tank,Unit 400 Storage,Product storage,TA,FR,Store finished product,250000,48,none

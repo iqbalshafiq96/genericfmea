@@ -1,0 +1,11 @@
+min_mtbf_hrs,max_mtbf_hrs,score,description
+0,730,10,At least monthly
+730,2190,9,Monthly to quarterly
+2190,4380,8,Quarterly to half-yearly
+4380,8760,7,Half-yearly to yearly
+8760,17520,6,Once in 1–2 years
+17520,43800,5,Once in 2–5 years
+43800,87600,4,Once in 5–10 years
+87600,175200,3,Once in 10–20 years
+175200,438000,2,Once in 20–50 years
+438000,100000000,1,Less than once in 50 years

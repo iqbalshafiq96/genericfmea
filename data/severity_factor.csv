@@ -1,0 +1,4 @@
+failure_class,factor,description
+critical,1.0,Immediate cessation of required function (ISO 14224 Clause 3 critical failure)
+degraded,0.5,Function compromised but not ceased (degraded failure)
+incipient,0.1,Imperfection that may lead to degraded or critical failure (incipient failure)

@@ -1,0 +1,2430 @@
+{
+ "levels": [
+  {
+   "level": 1,
+   "label": "Industry",
+   "definition": "Type of main industry."
+  },
+  {
+   "level": 2,
+   "label": "Business category",
+   "definition": "Type of business category."
+  },
+  {
+   "level": 3,
+   "label": "Installation",
+   "definition": "Type of installation."
+  },
+  {
+   "level": 4,
+   "label": "Plant or unit",
+   "definition": "Type of plant or unit."
+  },
+  {
+   "level": 5,
+   "label": "Section or system",
+   "definition": "Type of section or system."
+  },
+  {
+   "level": 6,
+   "label": "Equipment unit",
+   "definition": "Type of equipment unit."
+  },
+  {
+   "level": 7,
+   "label": "Sub-unit",
+   "definition": "Type of subunit."
+  },
+  {
+   "level": 8,
+   "label": "Component or maintainable item",
+   "definition": "Type of component or maintainable item."
+  },
+  {
+   "level": 9,
+   "label": "Part",
+   "definition": "Type of part."
+  }
+ ],
+ "classes": {
+  "BL": {
+   "code": "BL",
+   "skos": "BlowerAndFanClass",
+   "label": "Blower and fan class",
+   "category": "RotatingEquipment",
+   "rdl": "BlowerAndFan",
+   "types": [],
+   "has_fm_table": false
+  },
+  "CF": {
+   "code": "CF",
+   "skos": "CentrifugeClass",
+   "label": "Centrifuge class",
+   "category": "RotatingEquipment",
+   "rdl": "Centrifuge",
+   "types": [],
+   "has_fm_table": false
+  },
+  "CE": {
+   "code": "CE",
+   "skos": "CombustionEngineClass",
+   "label": "Combustion engine class",
+   "category": "RotatingEquipment",
+   "rdl": "CombustionEngine",
+   "types": [
+    {
+     "code": "DE",
+     "skos": "DieselEngine",
+     "label": "Diesel engine",
+     "rdl": "CombustionEngine"
+    },
+    {
+     "code": "GE",
+     "skos": "OttoGasEngine",
+     "label": "Otto gas engine",
+     "rdl": "CombustionEngine"
+    }
+   ],
+   "has_fm_table": true
+  },
+  "CO": {
+   "code": "CO",
+   "skos": "CompressorClass",
+   "label": "Compressor class",
+   "category": "RotatingEquipment",
+   "rdl": "Compressor",
+   "types": [
+    {
+     "code": "AX",
+     "skos": "AxialCompressor",
+     "label": "Axial compressor",
+     "rdl": "Compressor"
+    },
+    {
+     "code": "CE",
+     "skos": "CentrifugalCompressor",
+     "label": "Centrifugal compressor",
+     "rdl": "Compressor"
+    },
+    {
+     "code": "RE",
+     "skos": "ReciprocatingCompressor",
+     "label": "Reciprocating compressor",
+     "rdl": "Compressor"
+    },
+    {
+     "code": "SC",
+     "skos": "ScrewCompressor",
+     "label": "Screw compressor",
+     "rdl": "Compressor"
+    }
+   ],
+   "has_fm_table": true
+  },
+  "EG": {
+   "code": "EG",
+   "skos": "ElectricGeneratorClass",
+   "label": "Electric generator class",
+   "category": "RotatingEquipment",
+   "rdl": "ElectricGenerator",
+   "types": [
+    {
+     "code": "MD",
+     "skos": "EngineDrivenElectricGenerator",
+     "label": "Engine driven electric generator",
+     "rdl": "ElectricGenerator"
+    },
+    {
+     "code": "SD",
+     "skos": "SteamTurbineDrivenElectricGenerator",
+     "label": "Steam turbine driven electric generator",
+     "rdl": "ElectricGenerator"
+    },
+    {
+     "code": "TD",
+     "skos": "GasTurbineDrivenElectricGenerator",
+     "label": "Gas turbine driven electric generator",
+     "rdl": "ElectricGenerator"
+    },
+    {
+     "code": "TE",
+     "skos": "TurboexpanderDrivenElectricGenerator",
+     "label": "Turboexpander driven electric generator",
+     "rdl": "ElectricGenerator"
+    }
+   ],
+   "has_fm_table": true
+  },
+  "EM": {
+   "code": "EM",
+   "skos": "ElectricMotorClass",
+   "label": "Electric motor class",
+   "category": "RotatingEquipment",
+   "rdl": "ElectricMotor",
+   "types": [
+    {
+     "code": "AC",
+     "skos": "AlternatingCurrentElectricMotor",
+     "label": "Alternating current electric motor",
+     "rdl": "ElectricMotor"
+    },
+    {
+     "code": "DC",
+     "skos": "DirectCurrentElectricMotor",
+     "label": "Direct current electric motor",
+     "rdl": "ElectricMotor"
+    }
+   ],
+   "has_fm_table": true
+  },
+  "GT": {
+   "code": "GT",
+   "skos": "GasTurbineClass",
+   "label": "Gas turbine class",
+   "category": "RotatingEquipment",
+   "rdl": "GasTurbine",
+   "types": [
+    {
+     "code": "AD",
+     "skos": "AeroDerivativeGasTurbine",
+     "label": "Aero derivative gas turbine",
+     "rdl": "GasTurbine"
+    },
+    {
+     "code": "HD",
+     "skos": "HeavyDutyGasTurbine",
+     "label": "Heavy duty gas turbine",
+     "rdl": "GasTurbine"
+    },
+    {
+     "code": "IN",
+     "skos": "IndustrialGasTurbine",
+     "label": "Industrial gas turbine",
+     "rdl": "GasTurbine"
+    }
+   ],
+   "has_fm_table": true
+  },
+  "LE": {
+   "code": "LE",
+   "skos": "LiquidExpanderClass",
+   "label": "Liquid expander class",
+   "category": "RotatingEquipment",
+   "rdl": "LiquidExpander",
+   "types": [],
+   "has_fm_table": false
+  },
+  "MI": {
+   "code": "MI",
+   "skos": "MixerClass",
+   "label": "Mixer class",
+   "category": "RotatingEquipment",
+   "rdl": "Mixer",
+   "types": [],
+   "has_fm_table": false
+  },
+  "PU": {
+   "code": "PU",
+   "skos": "PumpClass",
+   "label": "Pump class",
+   "category": "RotatingEquipment",
+   "rdl": "Pump",
+   "types": [
+    {
+     "code": "CE",
+     "skos": "CentrifugalPump",
+     "label": "Centrifugal pump",
+     "rdl": "Pump"
+    },
+    {
+     "code": "RE",
+     "skos": "ReciprocatingPump",
+     "label": "Reciprocating pump",
+     "rdl": "Pump"
+    },
+    {
+     "code": "RO",
+     "skos": "RotaryPump",
+     "label": "Rotary pump",
+     "rdl": "Pump"
+    }
+   ],
+   "has_fm_table": true
+  },
+  "ST": {
+   "code": "ST",
+   "skos": "SteamTurbineClass",
+   "label": "Steam turbine class",
+   "category": "RotatingEquipment",
+   "rdl": "SteamTurbine",
+   "types": [
+    {
+     "code": "MS",
+     "skos": "MultiStageSteamTurbine",
+     "label": "Multi stage steam turbine",
+     "rdl": "SteamTurbine"
+    },
+    {
+     "code": "SS",
+     "skos": "SingleStageSteamTurbine",
+     "label": "Single stage steam turbine",
+     "rdl": "SteamTurbine"
+    }
+   ],
+   "has_fm_table": true
+  },
+  "TE": {
+   "code": "TE",
+   "skos": "TurboexpanderClass",
+   "label": "Turboexpander class",
+   "category": "RotatingEquipment",
+   "rdl": "Turboexpander",
+   "types": [
+    {
+     "code": "AX",
+     "skos": "AxialTurboexpander",
+     "label": "Axial turboexpander",
+     "rdl": "Turboexpander"
+    },
+    {
+     "code": "CE",
+     "skos": "CentrifugalTurboexpander",
+     "label": "Centrifugal turboexpander",
+     "rdl": "Turboexpander"
+    }
+   ],
+   "has_fm_table": true
+  },
+  "CV": {
+   "code": "CV",
+   "skos": "ConveyorAndElevatorClass",
+   "label": "Conveyor and elevator class",
+   "category": "MechanicalEquipment",
+   "rdl": "ConveyorAndElevator",
+   "types": [],
+   "has_fm_table": false
+  },
+  "CR": {
+   "code": "CR",
+   "skos": "CraneClass",
+   "label": "Crane class",
+   "category": "MechanicalEquipment",
+   "rdl": "Crane",
+   "types": [
+    {
+     "code": "DO",
+     "skos": "DieselHydraulicOperatedCrane",
+     "label": "Diesel hydraulic operated crane",
+     "rdl": "Crane"
+    },
+    {
+     "code": "HO",
+     "skos": "ElectroHydraulicOperatedCrane",
+     "label": "Electro hydraulic operated crane",
+     "rdl": "Crane"
+    }
+   ],
+   "has_fm_table": true
+  },
+  "FS": {
+   "code": "FS",
+   "skos": "FilterAndStrainerClass",
+   "label": "Filter and strainer class",
+   "category": "MechanicalEquipment",
+   "rdl": "FilterAndStrainer",
+   "types": [],
+   "has_fm_table": false
+  },
+  "HB": {
+   "code": "HB",
+   "skos": "HeaterAndBoilerClass",
+   "label": "Heater and boiler class",
+   "category": "MechanicalEquipment",
+   "rdl": "HeaterAndBoiler",
+   "types": [
+    {
+     "code": "DF",
+     "skos": "DirectFiredHeater",
+     "label": "Direct fired heater",
+     "rdl": "HeaterAndBoiler"
+    },
+    {
+     "code": "EB",
+     "skos": "ElectricBoiler",
+     "label": "Electric boiler",
+     "rdl": "HeaterAndBoiler"
+    },
+    {
+     "code": "EH",
+     "skos": "ElectricHeater",
+     "label": "Electric heater",
+     "rdl": "HeaterAndBoiler"
+    },
+    {
+     "code": "FB",
+     "skos": "HCFiredBoiler",
+     "label": "HC fired boiler",
+     "rdl": "HeaterAndBoiler"
+    },
+    {
+     "code": "HT",
+     "skos": "HeaterTreater",
+     "label": "Heater treater",
+     "rdl": "HeaterAndBoiler"
+    },
+    {
+     "code": "IF",
+     "skos": "IndirectHGFiredHeater",
+     "label": "Indirect h g fired heater",
+     "rdl": "HeaterAndBoiler"
+    },
+    {
+     "code": "NF",
+     "skos": "NonHGFiredBoiler",
+     "label": "Non h g fired boiler",
+     "rdl": "HeaterAndBoiler"
+    }
+   ],
+   "has_fm_table": true
+  },
+  "HE": {
+   "code": "HE",
+   "skos": "HeatExchangerClass",
+   "label": "Heat exchanger class",
+   "category": "MechanicalEquipment",
+   "rdl": "HeatExchanger",
+   "types": [
+    {
+     "code": "AC",
+     "skos": "AirCooledHeatExchanger",
+     "label": "Air cooled heat exchanger",
+     "rdl": "HeatExchanger"
+    },
+    {
+     "code": "BY",
+     "skos": "BayonetHeatExchanger",
+     "label": "Bayonet heat exchanger",
+     "rdl": "HeatExchanger"
+    },
+    {
+     "code": "DP",
+     "skos": "DoublePipeHeatExchanger",
+     "label": "Double pipe heat exchanger",
+     "rdl": "HeatExchanger"
+    },
+    {
+     "code": "P",
+     "skos": "PlateHeatExchanger",
+     "label": "Plate heat exchanger",
+     "rdl": "HeatExchanger"
+    },
+    {
+     "code": "PC",
+     "skos": "PrintedCircuitHeatExchanger",
+     "label": "Printed circuit heat exchanger",
+     "rdl": "HeatExchanger"
+    },
+    {
+     "code": "PF",
+     "skos": "PlateFinHeatExchanger",
+     "label": "Plate fin heat exchanger",
+     "rdl": "HeatExchanger"
+    },
+    {
+     "code": "S",
+     "skos": "SpiralHeatExchanger",
+     "label": "Spiral heat exchanger",
+     "rdl": "HeatExchanger"
+    },
+    {
+     "code": "ST",
+     "skos": "ShellAndTubeHeatExchanger",
+     "label": "Shell and tube heat exchanger",
+     "rdl": "HeatExchanger"
+    },
+    {
+     "code": "SW",
+     "skos": "SpiralWoundHeatExchanger",
+     "label": "Spiral wound heat exchanger",
+     "rdl": "HeatExchanger"
+    }
+   ],
+   "has_fm_table": true
+  },
+  "LA": {
+   "code": "LA",
+   "skos": "LoadingArmClass",
+   "label": "Loading arm class",
+   "category": "MechanicalEquipment",
+   "rdl": "LoadingArm",
+   "types": [],
+   "has_fm_table": false
+  },
+  "PL": {
+   "code": "PL",
+   "skos": "OffshorePipelineClass",
+   "label": "Offshore pipeline class",
+   "category": "MechanicalEquipment",
+   "rdl": "OffshorePipeline",
+   "types": [],
+   "has_fm_table": false
+  },
+  "PI": {
+   "code": "PI",
+   "skos": "PipingClass",
+   "label": "Piping class",
+   "category": "MechanicalEquipment",
+   "rdl": "Piping",
+   "types": [
+    {
+     "code": "CA",
+     "skos": "CarbonSteelPiping",
+     "label": "Carbon steel piping",
+     "rdl": "Piping"
+    },
+    {
+     "code": "LO",
+     "skos": "HighStrengthLowAlloySteelPiping",
+     "label": "High strength low alloy steel piping",
+     "rdl": "Piping"
+    },
+    {
+     "code": "PO",
+     "skos": "PolymerIncludingFibreReinforcedPiping",
+     "label": "Polymer including fibre reinforced piping",
+     "rdl": "Piping"
+    },
+    {
+     "code": "ST",
+     "skos": "StainlessSteelPiping",
+     "label": "Stainless steel piping",
+     "rdl": "Piping"
+    },
+    {
+     "code": "TI",
+     "skos": "TitaniumPiping",
+     "label": "Titanium piping",
+     "rdl": "Piping"
+    }
+   ],
+   "has_fm_table": true
+  },
+  "VE": {
+   "code": "VE",
+   "skos": "PressureVesselClass",
+   "label": "Pressure vessel class",
+   "category": "MechanicalEquipment",
+   "rdl": "Vessel",
+   "types": [
+    {
+     "code": "AD",
+     "skos": "AdsorberPressureVessel",
+     "label": "Adsorber pressure vessel",
+     "rdl": "Vessel"
+    },
+    {
+     "code": "CA",
+     "skos": "CoalescerPressureVessel",
+     "label": "Coalescer pressure vessel",
+     "rdl": "Vessel"
+    },
+    {
+     "code": "CO",
+     "skos": "ContactorPressureVessel",
+     "label": "Contactor vessel",
+     "rdl": "Vessel"
+    },
+    {
+     "code": "CY",
+     "skos": "CyclonePressureVessel",
+     "label": "Cyclone pressure vessel",
+     "rdl": "Vessel"
+    },
+    {
+     "code": "DA",
+     "skos": "DeAeratorPressureVessel",
+     "label": "De-aerator pressure vessel",
+     "rdl": "Vessel"
+    },
+    {
+     "code": "DC",
+     "skos": "DistillationColumnPressureVessel",
+     "label": "Distillation column vessel",
+     "rdl": "Vessel"
+    },
+    {
+     "code": "DR",
+     "skos": "DryerPressureVessel",
+     "label": "Dryer pressure vessel",
+     "rdl": "Vessel"
+    },
+    {
+     "code": "FD",
+     "skos": "FlashDrumPressureVessel",
+     "label": "Flash drum pressure vessel",
+     "rdl": "Vessel"
+    },
+    {
+     "code": "HY",
+     "skos": "HydrocyclonePressureVessel",
+     "label": "Hydrocyclone pressure vessel",
+     "rdl": "Vessel"
+    },
+    {
+     "code": "PT",
+     "skos": "PigTrapPressureVessel",
+     "label": "Pig trap pressure vessel",
+     "rdl": "Vessel"
+    },
+    {
+     "code": "RE",
+     "skos": "ReactorPressureVessel",
+     "label": "Reactor pressure vessel",
+     "rdl": "Vessel"
+    },
+    {
+     "code": "SA",
+     "skos": "SaturatorPressureVessel",
+     "label": "Saturator pressure vessel",
+     "rdl": "Vessel"
+    },
+    {
+     "code": "SB",
+     "skos": "ScrubberPressureVessel",
+     "label": "Scrubber vessel",
+     "rdl": "Vessel"
+    },
+    {
+     "code": "SC",
+     "skos": "SlugCatcherPressureVessel",
+     "label": "Slug catcher pressure vessel",
+     "rdl": "Vessel"
+    },
+    {
+     "code": "SD",
+     "skos": "SurgeDrumPressureVessel",
+     "label": "Surge drum pressure vessel",
+     "rdl": "Vessel"
+    },
+    {
+     "code": "SE",
+     "skos": "SeparatorPressureVessel",
+     "label": "Separator pressure vessel",
+     "rdl": "Vessel"
+    },
+    {
+     "code": "SP",
+     "skos": "StripperPressureVessel",
+     "label": "Stripper vessel",
+     "rdl": "Vessel"
+    }
+   ],
+   "has_fm_table": true
+  },
+  "SI": {
+   "code": "SI",
+   "skos": "SiloClass",
+   "label": "Silo class",
+   "category": "MechanicalEquipment",
+   "rdl": "Silo",
+   "types": [],
+   "has_fm_table": false
+  },
+  "SE": {
+   "code": "SE",
+   "skos": "SteamEjectorClass",
+   "label": "Steam ejector class",
+   "category": "MechanicalEquipment",
+   "rdl": "SteamEjector",
+   "types": [],
+   "has_fm_table": false
+  },
+  "TA": {
+   "code": "TA",
+   "skos": "StorageTankClass",
+   "label": "Storage tank class",
+   "category": "MechanicalEquipment",
+   "rdl": "StorageTank",
+   "types": [
+    {
+     "code": "DP",
+     "skos": "DiaphragmStorageTank",
+     "label": "Diaphragm storage tank",
+     "rdl": "StorageTank"
+    },
+    {
+     "code": "EF",
+     "skos": "ExternalFloatingRoofStorageTank",
+     "label": "External floating roof storage tank",
+     "rdl": "StorageTank"
+    },
+    {
+     "code": "FR",
+     "skos": "FixedRoofStorageTank",
+     "label": "Fixed roof storage tank",
+     "rdl": "StorageTank"
+    },
+    {
+     "code": "IF",
+     "skos": "FixedRoofWithInternalFloatingRoofStorageTank",
+     "label": "Fixed roof with internal floating roof storage tank",
+     "rdl": "StorageTank"
+    },
+    {
+     "code": "LR",
+     "skos": "LiftingRoofStorageTank",
+     "label": "Lifting roof storage tank",
+     "rdl": "StorageTank"
+    },
+    {
+     "code": "RL",
+     "skos": "RooflessStorageTank",
+     "label": "Roofless storage tank",
+     "rdl": "StorageTank"
+    }
+   ],
+   "has_fm_table": false
+  },
+  "SW": {
+   "code": "SW",
+   "skos": "SwivelClass",
+   "label": "Swivel class",
+   "category": "MechanicalEquipment",
+   "rdl": "Swivel",
+   "types": [
+    {
+     "code": "AX",
+     "skos": "AxialSwivel",
+     "label": "Axial swivel",
+     "rdl": "Swivel"
+    },
+    {
+     "code": "ES",
+     "skos": "ElectricSignalSwivel",
+     "label": "Electric signal swivel",
+     "rdl": "Swivel"
+    },
+    {
+     "code": "TO",
+     "skos": "ToroidalSwivel",
+     "label": "Toroidal swivel",
+     "rdl": "Swivel"
+    }
+   ],
+   "has_fm_table": true
+  },
+  "TU": {
+   "code": "TU",
+   "skos": "TurretClass",
+   "label": "Turret class",
+   "category": "MechanicalEquipment",
+   "rdl": "Turret",
+   "types": [
+    {
+     "code": "DT",
+     "skos": "DisconnectableTurret",
+     "label": "Disconnectable turret",
+     "rdl": "Turret"
+    },
+    {
+     "code": "PT",
+     "skos": "PermanentTurret",
+     "label": "Permanent turret",
+     "rdl": "Turret"
+    }
+   ],
+   "has_fm_table": true
+  },
+  "WI": {
+   "code": "WI",
+   "skos": "WinchClass",
+   "label": "Winch class",
+   "category": "MechanicalEquipment",
+   "rdl": "Winch",
+   "types": [
+    {
+     "code": "EW",
+     "skos": "ElectricWinch",
+     "label": "Electric winch",
+     "rdl": "Winch"
+    },
+    {
+     "code": "HW",
+     "skos": "HydraulicWinch",
+     "label": "Hydraulic winch",
+     "rdl": "Winch"
+    }
+   ],
+   "has_fm_table": true
+  },
+  "FC": {
+   "code": "FC",
+   "skos": "FrequencyConverterClass",
+   "label": "Frequency converter class",
+   "category": "ElectricalEquipment",
+   "rdl": "FrequencyConverter",
+   "types": [
+    {
+     "code": "HV",
+     "skos": "HighVoltageFrequencyConverter",
+     "label": "High voltage frequency converter",
+     "rdl": "FrequencyConverter"
+    },
+    {
+     "code": "LV",
+     "skos": "LowVoltageFrequencyConverter",
+     "label": "Low voltage frequency converter",
+     "rdl": "FrequencyConverter"
+    }
+   ],
+   "has_fm_table": false
+  },
+  "PC": {
+   "code": "PC",
+   "skos": "PowerCableAndTerminationClass",
+   "label": "Power cable and termination class",
+   "category": "ElectricalEquipment",
+   "rdl": "PowerCableAndTermination",
+   "types": [],
+   "has_fm_table": false
+  },
+  "PT": {
+   "code": "PT",
+   "skos": "PowerTransformerClass",
+   "label": "Power transformer class",
+   "category": "ElectricalEquipment",
+   "rdl": "PowerTransformer",
+   "types": [
+    {
+     "code": "DT",
+     "skos": "DryPowerTransformer",
+     "label": "Dry power transformer",
+     "rdl": "PowerTransformer"
+    },
+    {
+     "code": "OT",
+     "skos": "OilImmersedPowerTransformer",
+     "label": "Oil immersed power transformer",
+     "rdl": "PowerTransformer"
+    }
+   ],
+   "has_fm_table": true
+  },
+  "SG": {
+   "code": "SG",
+   "skos": "SwitchgearClass",
+   "label": "Switchgear class",
+   "category": "ElectricalEquipment",
+   "rdl": "Switchgear",
+   "types": [
+    {
+     "code": "HA",
+     "skos": "HighVoltageAirInsulatedSwitchgear",
+     "label": "High voltage air insulated switchgear",
+     "rdl": "Switchgear"
+    },
+    {
+     "code": "HG",
+     "skos": "HighVoltageGasInsulatedSwitchgear",
+     "label": "High voltage gas insulated switchgear",
+     "rdl": "Switchgear"
+    },
+    {
+     "code": "LV",
+     "skos": "LowVoltageSwitchgear",
+     "label": "Low voltage switchgear",
+     "rdl": "Switchgear"
+    },
+    {
+     "code": "OV",
+     "skos": "OilAndVacuumInsulatedSwitchgear",
+     "label": "Oil and vacuum insulated switchgear",
+     "rdl": "Switchgear"
+    }
+   ],
+   "has_fm_table": false
+  },
+  "UP": {
+   "code": "UP",
+   "skos": "UninterruptiblePowerSupply",
+   "label": "Uninterruptible power supply class",
+   "category": "ElectricalEquipment",
+   "rdl": "UninterruptiblePowerSupply",
+   "types": [
+    {
+     "code": "UB",
+     "skos": "DualUPSWithStandbyBypass",
+     "label": "Dual UPS with standby bypass",
+     "rdl": "UninterruptiblePowerSupply"
+    },
+    {
+     "code": "UD",
+     "skos": "DualUPSWithoutBypass",
+     "label": "Dual UPS without bypass",
+     "rdl": "UninterruptiblePowerSupply"
+    },
+    {
+     "code": "US",
+     "skos": "SingleUPSWithBypass",
+     "label": "Single UPS with bypass",
+     "rdl": "UninterruptiblePowerSupply"
+    },
+    {
+     "code": "UT",
+     "skos": "SingleUPSWithoutBypass",
+     "label": "Single UPS without bypass",
+     "rdl": "UninterruptiblePowerSupply"
+    }
+   ],
+   "has_fm_table": true
+  },
+  "CL": {
+   "code": "CL",
+   "skos": "ControlLogicUnitClass",
+   "label": "Control logic unit class",
+   "category": "SafetyAndControlEquipment",
+   "rdl": "ControlLogicUnit",
+   "types": [
+    {
+     "code": "DC",
+     "skos": "DistributedControlUnit",
+     "label": "Distributed control unit",
+     "rdl": "ControlLogicUnit"
+    },
+    {
+     "code": "LC",
+     "skos": "ProgrammableLogicController",
+     "label": "Programmable logic controller",
+     "rdl": "ControlLogicUnit"
+    },
+    {
+     "code": "PA",
+     "skos": "ProgrammableAutomationController",
+     "label": "Programmable automation controller",
+     "rdl": "ControlLogicUnit"
+    },
+    {
+     "code": "PC",
+     "skos": "ComputerControlUnit",
+     "label": "Computer control unit",
+     "rdl": "ControlLogicUnit"
+    },
+    {
+     "code": "RL",
+     "skos": "RelayControlUnit",
+     "label": "Relay control unit",
+     "rdl": "ControlLogicUnit"
+    },
+    {
+     "code": "SL",
+     "skos": "SingleLoopController",
+     "label": "Single loop controller",
+     "rdl": "ControlLogicUnit"
+    },
+    {
+     "code": "SS",
+     "skos": "SolidStateControlUnit",
+     "label": "Solid state control unit",
+     "rdl": "ControlLogicUnit"
+    }
+   ],
+   "has_fm_table": true
+  },
+  "EC": {
+   "code": "EC",
+   "skos": "EmergencyCommunicationEquipmentClass",
+   "label": "Emergency communication equipment class",
+   "category": "SafetyAndControlEquipment",
+   "rdl": "EmergencyCommunicationEquipment",
+   "types": [],
+   "has_fm_table": false
+  },
+  "ER": {
+   "code": "ER",
+   "skos": "EscapeAndEvacuationEquipmentClass",
+   "label": "Escape and evacuation equipment class",
+   "category": "SafetyAndControlEquipment",
+   "rdl": "EscapeAndEvacuationEquipment",
+   "types": [],
+   "has_fm_table": false
+  },
+  "FG": {
+   "code": "FG",
+   "skos": "FireAndGasDetectorClass",
+   "label": "Fire and gas detector class",
+   "category": "SafetyAndControlEquipment",
+   "rdl": "FireAndGasDetector",
+   "types": [
+    {
+     "code": "AB",
+     "skos": "HydrocarbonGasDetector",
+     "label": "Hydrocarbon gas detector",
+     "rdl": "GasDetector"
+    },
+    {
+     "code": "AO",
+     "skos": "OtherGasDetector",
+     "label": "Other gas detector",
+     "rdl": "GasDetector"
+    },
+    {
+     "code": "AS",
+     "skos": "ToxicGasDetector",
+     "label": "Toxic gas detector",
+     "rdl": "GasDetector"
+    },
+    {
+     "code": "BA",
+     "skos": "OtherFireDetector",
+     "label": "Other fire detector",
+     "rdl": "FireDetector"
+    },
+    {
+     "code": "BF",
+     "skos": "FlameFireDetector",
+     "label": "Flame fire detector",
+     "rdl": "FireDetector"
+    },
+    {
+     "code": "BH",
+     "skos": "HeatFireDetector",
+     "label": "Heat fire detector",
+     "rdl": "FireDetector"
+    },
+    {
+     "code": "BM",
+     "skos": "ManualPushbuttonFireDetector",
+     "label": "Manual pushbutton fire detector",
+     "rdl": "FireDetector"
+    },
+    {
+     "code": "BS",
+     "skos": "SmokeCombustionFireDetector",
+     "label": "Smoke combustion fire detector",
+     "rdl": "FireDetector"
+    }
+   ],
+   "has_fm_table": true
+  },
+  "FF": {
+   "code": "FF",
+   "skos": "FireFightingEquipmentClass",
+   "label": "Fire fighting equipment class",
+   "category": "SafetyAndControlEquipment",
+   "rdl": "FireFightingEquipment",
+   "types": [],
+   "has_fm_table": false
+  },
+  "FI": {
+   "code": "FI",
+   "skos": "FlareIgnitionClass",
+   "label": "Flare ignition class",
+   "category": "SafetyAndControlEquipment",
+   "rdl": "FlareIgnition",
+   "types": [],
+   "has_fm_table": false
+  },
+  "IG": {
+   "code": "IG",
+   "skos": "InertGasEquipmentClass",
+   "label": "Inert gas equipment class",
+   "category": "SafetyAndControlEquipment",
+   "rdl": "InertGasEquipment",
+   "types": [],
+   "has_fm_table": false
+  },
+  "IP": {
+   "code": "IP",
+   "skos": "InputDeviceClass",
+   "label": "Input device class",
+   "category": "SafetyAndControlEquipment",
+   "rdl": "InputDevice",
+   "types": [
+    {
+     "code": "AN",
+     "skos": "AnalyserInputDevice",
+     "label": "Analyser input device",
+     "rdl": "InputDevice"
+    },
+    {
+     "code": "CO",
+     "skos": "CorrosionInputDevice",
+     "label": "Corrosion input device",
+     "rdl": "InputDevice"
+    },
+    {
+     "code": "DI",
+     "skos": "DisplacementInputDevice",
+     "label": "Displacement input device",
+     "rdl": "InputDevice"
+    },
+    {
+     "code": "FS",
+     "skos": "FlowInputDevice",
+     "label": "Flow input device",
+     "rdl": "InputDevice"
+    },
+    {
+     "code": "LP",
+     "skos": "LimitSwitchInputDevice",
+     "label": "Limit switch input device",
+     "rdl": "InputDevice"
+    },
+    {
+     "code": "LS",
+     "skos": "LevelInputDevice",
+     "label": "Level input device",
+     "rdl": "InputDevice"
+    },
+    {
+     "code": "OT",
+     "skos": "OtherInputDevice",
+     "label": "Other input device",
+     "rdl": "InputDevice"
+    },
+    {
+     "code": "PB",
+     "skos": "OnOffPushbuttonInputDevice",
+     "label": "On off pushbutton input device",
+     "rdl": "InputDevice"
+    },
+    {
+     "code": "PS",
+     "skos": "PressureInputDevice",
+     "label": "Pressure input device",
+     "rdl": "InputDevice"
+    },
+    {
+     "code": "SP",
+     "skos": "SpeedInputDevice",
+     "label": "Speed input device",
+     "rdl": "InputDevice"
+    },
+    {
+     "code": "TS",
+     "skos": "TemperatureInputDevice",
+     "label": "Temperature input device",
+     "rdl": "InputDevice"
+    },
+    {
+     "code": "VI",
+     "skos": "VibrationInputDevice",
+     "label": "Vibration input device",
+     "rdl": "InputDevice"
+    },
+    {
+     "code": "WE",
+     "skos": "WeightInputDevice",
+     "label": "Weight input device",
+     "rdl": "InputDevice"
+    }
+   ],
+   "has_fm_table": true
+  },
+  "LB": {
+   "code": "LB",
+   "skos": "LifeboatClass",
+   "label": "Lifeboat class",
+   "category": "SafetyAndControlEquipment",
+   "rdl": "Lifeboat",
+   "types": [],
+   "has_fm_table": false
+  },
+  "NO": {
+   "code": "NO",
+   "skos": "NozzleClass",
+   "label": "Nozzle class",
+   "category": "SafetyAndControlEquipment",
+   "rdl": "Nozzle",
+   "types": [
+    {
+     "code": "DN",
+     "skos": "DelugeNozzle",
+     "label": "Deluge nozzle",
+     "rdl": "Nozzle"
+    },
+    {
+     "code": "GA",
+     "skos": "GaseousNozzle",
+     "label": "Gaseous nozzle",
+     "rdl": "Nozzle"
+    },
+    {
+     "code": "SR",
+     "skos": "SprinklerNozzle",
+     "label": "Sprinkler nozzle",
+     "rdl": "Nozzle"
+    },
+    {
+     "code": "WM",
+     "skos": "WaterMistNozzle",
+     "label": "Water mist nozzle",
+     "rdl": "Nozzle"
+    }
+   ],
+   "has_fm_table": false
+  },
+  "TC": {
+   "code": "TC",
+   "skos": "TelecommunicationsClass",
+   "label": "Telecommunications class",
+   "category": "SafetyAndControlEquipment",
+   "rdl": "Telecommunications",
+   "types": [],
+   "has_fm_table": false
+  },
+  "VA": {
+   "code": "VA",
+   "skos": "ValveClass",
+   "label": "Valve class",
+   "category": "SafetyAndControlEquipment",
+   "rdl": "Valve",
+   "types": [
+    {
+     "code": "AF",
+     "skos": "AxialFlowValve",
+     "label": "Axial flow valve",
+     "rdl": "Valve"
+    },
+    {
+     "code": "BA",
+     "skos": "BallValve",
+     "label": "Ball valve",
+     "rdl": "Valve"
+    },
+    {
+     "code": "BP",
+     "skos": "ButterflyValve",
+     "label": "Butterfly valve",
+     "rdl": "Valve"
+    },
+    {
+     "code": "CH",
+     "skos": "CheckValve",
+     "label": "Check valve",
+     "rdl": "Valve"
+    },
+    {
+     "code": "DI",
+     "skos": "DiscValve",
+     "label": "Disc valve",
+     "rdl": "Valve"
+    },
+    {
+     "code": "ES",
+     "skos": "ExternalSleeveValve",
+     "label": "External sleeve valve",
+     "rdl": "Valve"
+    },
+    {
+     "code": "FL",
+     "skos": "FlapperValve",
+     "label": "Flapper valve",
+     "rdl": "Valve"
+    },
+    {
+     "code": "GA",
+     "skos": "GateValve",
+     "label": "Gate valve",
+     "rdl": "Valve"
+    },
+    {
+     "code": "GL",
+     "skos": "GlobeValve",
+     "label": "Globe valve",
+     "rdl": "Valve"
+    },
+    {
+     "code": "MO",
+     "skos": "MultipleOrificeValve",
+     "label": "Multiple orifice valve",
+     "rdl": "Valve"
+    },
+    {
+     "code": "NE",
+     "skos": "NeedleValve",
+     "label": "Needle valve",
+     "rdl": "Valve"
+    },
+    {
+     "code": "OH",
+     "skos": "OtherValve",
+     "label": "Other valve",
+     "rdl": "Valve"
+    },
+    {
+     "code": "PC",
+     "skos": "PlugAndCageValve",
+     "label": "Plug and cage valve",
+     "rdl": "Valve"
+    },
+    {
+     "code": "PG",
+     "skos": "PlugValve",
+     "label": "Plug valve",
+     "rdl": "Valve"
+    },
+    {
+     "code": "PI",
+     "skos": "PinchValve",
+     "label": "Pinch valve",
+     "rdl": "Valve"
+    },
+    {
+     "code": "SB",
+     "skos": "PSVConventionalWithBellowValve",
+     "label": "P s v conventional with bellow valve",
+     "rdl": "Valve"
+    },
+    {
+     "code": "SC",
+     "skos": "PSVConventionalValve",
+     "label": "P s v conventional valve",
+     "rdl": "Valve"
+    },
+    {
+     "code": "SP",
+     "skos": "PSVPilotOperatedValve",
+     "label": "P s v pilot operated valve",
+     "rdl": "Valve"
+    },
+    {
+     "code": "SV",
+     "skos": "PSVVacuumReliefValve",
+     "label": "P s v vacuum relief valve",
+     "rdl": "Valve"
+    },
+    {
+     "code": "WA",
+     "skos": "ThreeWayValve",
+     "label": "Three way valve",
+     "rdl": "Valve"
+    }
+   ],
+   "has_fm_table": true
+  }
+ },
+ "allowed": {
+  "CombustionEngine": [
+   "abnormal_instrument_reading",
+   "breakdown",
+   "erratic_output",
+   "external_leakage_fuel",
+   "external_leakage_utility_medium",
+   "failure_to_start_on_demand",
+   "failure_to_stop_on_demand",
+   "high_output",
+   "internal_leakage",
+   "low_output",
+   "minor_inservice_problems",
+   "noise",
+   "other_failure_mode",
+   "overheating",
+   "parameter_deviation",
+   "plugged_or_choked",
+   "spurious_stop",
+   "structural_deficiency",
+   "unknown_failure_mode",
+   "vibration"
+  ],
+  "Compressor": [
+   "abnormal_instrument_reading",
+   "breakdown",
+   "erratic_output",
+   "external_leakage_process_medium",
+   "external_leakage_utility_medium",
+   "failure_to_start_on_demand",
+   "failure_to_stop_on_demand",
+   "high_output",
+   "internal_leakage",
+   "low_output",
+   "minor_inservice_problems",
+   "noise",
+   "other_failure_mode",
+   "overheating",
+   "parameter_deviation",
+   "plugged_or_choked",
+   "spurious_stop",
+   "structural_deficiency",
+   "unknown_failure_mode",
+   "vibration"
+  ],
+  "ElectricGenerator": [
+   "abnormal_instrument_reading",
+   "breakdown",
+   "external_leakage_utility_medium",
+   "failure_to_start_on_demand",
+   "failure_to_stop_on_demand",
+   "low_output",
+   "minor_inservice_problems",
+   "noise",
+   "other_failure_mode",
+   "overheating",
+   "parameter_deviation",
+   "spurious_stop",
+   "structural_deficiency",
+   "unknown_failure_mode",
+   "vibration"
+  ],
+  "ElectricMotor": [
+   "abnormal_instrument_reading",
+   "breakdown",
+   "erratic_output",
+   "external_leakage_utility_medium",
+   "failure_to_start_on_demand",
+   "failure_to_stop_on_demand",
+   "high_output",
+   "low_output",
+   "minor_inservice_problems",
+   "noise",
+   "other_failure_mode",
+   "overheating",
+   "parameter_deviation",
+   "spurious_stop",
+   "structural_deficiency",
+   "unknown_failure_mode",
+   "vibration"
+  ],
+  "GasTurbine": [
+   "abnormal_instrument_reading",
+   "breakdown",
+   "erratic_output",
+   "external_leakage_fuel",
+   "external_leakage_process_medium",
+   "external_leakage_utility_medium",
+   "failure_to_start_on_demand",
+   "high_output",
+   "internal_leakage",
+   "low_output",
+   "minor_inservice_problems",
+   "noise",
+   "other_failure_mode",
+   "overheating",
+   "parameter_deviation",
+   "plugged_or_choked",
+   "spurious_stop",
+   "structural_deficiency",
+   "unknown_failure_mode",
+   "vibration"
+  ],
+  "Pump": [
+   "abnormal_instrument_reading",
+   "breakdown",
+   "erratic_output",
+   "external_leakage_process_medium",
+   "external_leakage_utility_medium",
+   "failure_to_start_on_demand",
+   "high_output",
+   "internal_leakage",
+   "low_output",
+   "minor_inservice_problems",
+   "noise",
+   "other_failure_mode",
+   "overheating",
+   "parameter_deviation",
+   "plugged_or_choked",
+   "spurious_stop",
+   "structural_deficiency",
+   "unknown_failure_mode",
+   "vibration"
+  ],
+  "SteamTurbine": [
+   "abnormal_instrument_reading",
+   "breakdown",
+   "erratic_output",
+   "external_leakage_fuel",
+   "external_leakage_process_medium",
+   "external_leakage_utility_medium",
+   "failure_to_start_on_demand",
+   "high_output",
+   "internal_leakage",
+   "low_output",
+   "minor_inservice_problems",
+   "noise",
+   "other_failure_mode",
+   "overheating",
+   "parameter_deviation",
+   "plugged_or_choked",
+   "spurious_stop",
+   "structural_deficiency",
+   "unknown_failure_mode",
+   "vibration"
+  ],
+  "Turboexpander": [
+   "abnormal_instrument_reading",
+   "breakdown",
+   "erratic_output",
+   "external_leakage_process_medium",
+   "external_leakage_utility_medium",
+   "failure_to_start_on_demand",
+   "high_output",
+   "internal_leakage",
+   "low_output",
+   "minor_inservice_problems",
+   "noise",
+   "other_failure_mode",
+   "overheating",
+   "parameter_deviation",
+   "plugged_or_choked",
+   "spurious_stop",
+   "structural_deficiency",
+   "unknown_failure_mode",
+   "vibration"
+  ],
+  "Crane": [
+   "abnormal_instrument_reading",
+   "breakdown",
+   "external_leakage_utility_medium",
+   "failure_to_rotate",
+   "failure_to_start_on_demand",
+   "internal_leakage",
+   "load_drop",
+   "minor_inservice_problems",
+   "noise",
+   "other_failure_mode",
+   "overheating",
+   "parameter_deviation",
+   "slippage",
+   "spurious_operation",
+   "structural_deficiency",
+   "unknown_failure_mode",
+   "vibration"
+  ],
+  "HeatExchanger": [
+   "abnormal_instrument_reading",
+   "external_leakage_process_medium",
+   "external_leakage_utility_medium",
+   "insufficient_heat_transfer",
+   "internal_leakage",
+   "minor_inservice_problems",
+   "other_failure_mode",
+   "parameter_deviation",
+   "plugged_or_choked",
+   "structural_deficiency",
+   "unknown_failure_mode"
+  ],
+  "HeaterAndBoiler": [
+   "abnormal_instrument_reading",
+   "external_leakage_process_medium",
+   "external_leakage_utility_medium",
+   "insufficient_heat_transfer",
+   "internal_leakage",
+   "minor_inservice_problems",
+   "other_failure_mode",
+   "overheating",
+   "parameter_deviation",
+   "plugged_or_choked",
+   "structural_deficiency",
+   "unknown_failure_mode"
+  ],
+  "Piping": [
+   "abnormal_instrument_reading",
+   "breakdown",
+   "external_leakage_process_medium",
+   "internal_leakage",
+   "minor_inservice_problems",
+   "noise",
+   "other_failure_mode",
+   "overheating",
+   "parameter_deviation",
+   "plugged_or_choked",
+   "power_or_signal_transmission_failure",
+   "structural_deficiency",
+   "unknown_failure_mode",
+   "vibration"
+  ],
+  "Vessel": [
+   "abnormal_instrument_reading",
+   "external_leakage_process_medium",
+   "external_leakage_utility_medium",
+   "insufficient_heat_transfer",
+   "minor_inservice_problems",
+   "other_failure_mode",
+   "parameter_deviation",
+   "plugged_or_choked",
+   "structural_deficiency",
+   "unknown_failure_mode"
+  ],
+  "Winch": [
+   "abnormal_instrument_reading",
+   "breakdown",
+   "external_leakage_utility_medium",
+   "failure_to_rotate",
+   "failure_to_start_on_demand",
+   "failure_to_stop_on_demand",
+   "load_drop",
+   "low_output",
+   "minor_inservice_problems",
+   "noise",
+   "other_failure_mode",
+   "overheating",
+   "parameter_deviation",
+   "slippage",
+   "spurious_operation",
+   "structural_deficiency",
+   "unknown_failure_mode",
+   "vibration"
+  ],
+  "Turret": [
+   "abnormal_instrument_reading",
+   "failure_to_connect",
+   "failure_to_disconnect",
+   "failure_to_function_as_intended",
+   "failure_to_rotate",
+   "loss_of_buoyancy",
+   "minor_inservice_problems",
+   "mooring_failure",
+   "noise",
+   "other_failure_mode",
+   "parameter_deviation",
+   "structural_deficiency",
+   "unknown_failure_mode"
+  ],
+  "Swivel": [
+   "abnormal_instrument_reading",
+   "external_leakage_process_medium",
+   "external_leakage_utility_medium",
+   "failure_to_connect",
+   "failure_to_function_as_intended",
+   "failure_to_rotate",
+   "internal_leakage",
+   "low_oil_supply_pressure",
+   "minor_inservice_problems",
+   "other_failure_mode",
+   "parameter_deviation",
+   "plugged_or_choked",
+   "power_or_signal_transmission_failure",
+   "structural_deficiency",
+   "unknown_failure_mode"
+  ],
+  "UninterruptiblePowerSupply": [
+   "erratic_output",
+   "failure_to_function_on_demand",
+   "faulty_output_frequency",
+   "faulty_output_voltage",
+   "loss_of_redundancy",
+   "minor_inservice_problems",
+   "other_failure_mode",
+   "overheating",
+   "parameter_deviation",
+   "spurious_operation",
+   "unknown_failure_mode"
+  ],
+  "PowerTransformer": [
+   "abnormal_instrument_reading",
+   "external_leakage_utility_medium",
+   "failure_to_function_on_demand",
+   "faulty_output_voltage",
+   "internal_leakage",
+   "minor_inservice_problems",
+   "other_failure_mode",
+   "overheating",
+   "parameter_deviation",
+   "plugged_or_choked",
+   "structural_deficiency",
+   "unknown_failure_mode"
+  ],
+  "FireDetector": [
+   "erratic_output",
+   "failure_to_function_on_demand",
+   "high_output",
+   "low_output",
+   "minor_inservice_problems",
+   "no_output",
+   "other_failure_mode",
+   "spurious_high_level_alarm",
+   "spurious_low_level_alarm",
+   "spurious_operation",
+   "unknown_failure_mode"
+  ],
+  "GasDetector": [
+   "high_output",
+   "low_output",
+   "no_output",
+   "other_failure_mode",
+   "spurious_high_level_alarm",
+   "spurious_low_level_alarm",
+   "spurious_operation",
+   "unknown_failure_mode",
+   "very_low_output"
+  ],
+  "InputDevice": [
+   "erratic_output",
+   "external_leakage_process_medium",
+   "external_leakage_utility_medium",
+   "failure_to_function_on_demand",
+   "high_output",
+   "low_output",
+   "minor_inservice_problems",
+   "no_output",
+   "other_failure_mode",
+   "spurious_operation",
+   "unknown_failure_mode"
+  ],
+  "ControlLogicUnit": [
+   "erratic_output",
+   "failure_to_function_on_demand",
+   "high_output",
+   "low_output",
+   "minor_inservice_problems",
+   "spurious_operation",
+   "unknown_failure_mode"
+  ],
+  "Valve": [
+   "abnormal_instrument_reading",
+   "delayed_operation",
+   "external_leakage_process_medium",
+   "external_leakage_utility_medium",
+   "failure_to_close_on_demand",
+   "failure_to_open_on_demand",
+   "high_output",
+   "internal_leakage",
+   "leakage_in_closed_position",
+   "low_output",
+   "minor_inservice_problems",
+   "other_failure_mode",
+   "plugged_or_choked",
+   "spurious_operation",
+   "structural_deficiency",
+   "unknown_failure_mode"
+  ],
+  "SubseaProductionControl": [
+   "abnormal_instrument_reading",
+   "external_leakage_process_medium",
+   "failure_to_function_on_demand",
+   "insufficient_power",
+   "internal_leakage",
+   "loss_of_redundancy",
+   "low_output",
+   "no_immediate_effect",
+   "other_failure_mode",
+   "spurious_operation"
+  ],
+  "XmasTree": [
+   "external_leakage_process_medium",
+   "external_leakage_utility_medium",
+   "failure_to_close_on_demand",
+   "failure_to_lock_unlock",
+   "failure_to_open_on_demand",
+   "failure_to_set_retrieve",
+   "insufficient_power",
+   "internal_leakage",
+   "loss_of_buoyancy",
+   "other_failure_mode",
+   "plugged_or_choked",
+   "spurious_operation",
+   "structural_deficiency"
+  ],
+  "SubseaPump": [
+   "abnormal_instrument_reading",
+   "external_leakage_process_medium",
+   "failure_to_function_on_demand",
+   "high_output",
+   "internal_leakage",
+   "low_output",
+   "other_failure_mode",
+   "spurious_operation"
+  ],
+  "Riser": [
+   "external_leakage_process_medium",
+   "external_leakage_utility_medium",
+   "internal_leakage",
+   "no_immediate_effect",
+   "other_failure_mode",
+   "plugged_or_choked",
+   "structural_deficiency"
+  ]
+ },
+ "failure_modes": {
+  "abnormal_instrument_reading": {
+   "key": "abnormal_instrument_reading",
+   "code": "AIR",
+   "label": "abnormal instrument reading"
+  },
+  "breakdown": {
+   "key": "breakdown",
+   "code": "BRD",
+   "label": "breakdown"
+  },
+  "delayed_operation": {
+   "key": "delayed_operation",
+   "code": "DOP",
+   "label": "delayed operation"
+  },
+  "erratic_output": {
+   "key": "erratic_output",
+   "code": "ERO",
+   "label": "erratic output"
+  },
+  "external_leakage_fuel": {
+   "key": "external_leakage_fuel",
+   "code": "ELF",
+   "label": "external leakage - fuel"
+  },
+  "external_leakage_process_medium": {
+   "key": "external_leakage_process_medium",
+   "code": "ELP",
+   "label": "external leakage - process medium"
+  },
+  "external_leakage_utility_medium": {
+   "key": "external_leakage_utility_medium",
+   "code": "ELU",
+   "label": "external leakage - utility medium"
+  },
+  "failure_to_close_on_demand": {
+   "key": "failure_to_close_on_demand",
+   "code": "FTC",
+   "label": "failure to close on demand"
+  },
+  "failure_to_connect": {
+   "key": "failure_to_connect",
+   "code": "FCO",
+   "label": "failure to connect"
+  },
+  "failure_to_disconnect": {
+   "key": "failure_to_disconnect",
+   "code": "FDC",
+   "label": "failure to disconnect"
+  },
+  "failure_to_function_as_intended": {
+   "key": "failure_to_function_as_intended",
+   "code": "FTI",
+   "label": "failure to function as intended"
+  },
+  "failure_to_function_on_demand": {
+   "key": "failure_to_function_on_demand",
+   "code": "FTF",
+   "label": "failure to function on demand"
+  },
+  "failure_to_lock_unlock": {
+   "key": "failure_to_lock_unlock",
+   "code": "FTL",
+   "label": "failure to lock/unlock"
+  },
+  "failure_to_open_on_demand": {
+   "key": "failure_to_open_on_demand",
+   "code": "FTO",
+   "label": "failure to open on demand"
+  },
+  "failure_to_rotate": {
+   "key": "failure_to_rotate",
+   "code": "FRO",
+   "label": "failure to rotate"
+  },
+  "failure_to_set_retrieve": {
+   "key": "failure_to_set_retrieve",
+   "code": "SET",
+   "label": "failure to set/retrieve"
+  },
+  "failure_to_start_on_demand": {
+   "key": "failure_to_start_on_demand",
+   "code": "FTS",
+   "label": "failure to start on demand"
+  },
+  "failure_to_stop_on_demand": {
+   "key": "failure_to_stop_on_demand",
+   "code": "STP",
+   "label": "failure to stop on demand"
+  },
+  "faulty_output_frequency": {
+   "key": "faulty_output_frequency",
+   "code": "FOF",
+   "label": "faulty output frequency"
+  },
+  "faulty_output_voltage": {
+   "key": "faulty_output_voltage",
+   "code": "FOV",
+   "label": "faulty output voltage"
+  },
+  "high_output": {
+   "key": "high_output",
+   "code": "HIO",
+   "label": "high output"
+  },
+  "insufficient_heat_transfer": {
+   "key": "insufficient_heat_transfer",
+   "code": "IHT",
+   "label": "insufficient heat transfer"
+  },
+  "insufficient_power": {
+   "key": "insufficient_power",
+   "code": "POW",
+   "label": "insufficient power"
+  },
+  "internal_leakage": {
+   "key": "internal_leakage",
+   "code": "INL",
+   "label": "internal leakage"
+  },
+  "leakage_in_closed_position": {
+   "key": "leakage_in_closed_position",
+   "code": "LCP",
+   "label": "leakage in closed position"
+  },
+  "load_drop": {
+   "key": "load_drop",
+   "code": "LOA",
+   "label": "load drop"
+  },
+  "loss_of_buoyancy": {
+   "key": "loss_of_buoyancy",
+   "code": "LOB",
+   "label": "loss of buoyancy"
+  },
+  "loss_of_redundancy": {
+   "key": "loss_of_redundancy",
+   "code": "LOR",
+   "label": "loss of redundancy"
+  },
+  "low_oil_supply_pressure": {
+   "key": "low_oil_supply_pressure",
+   "code": "LBP",
+   "label": "low oil supply pressure"
+  },
+  "low_output": {
+   "key": "low_output",
+   "code": "LOO",
+   "label": "low output"
+  },
+  "minor_inservice_problems": {
+   "key": "minor_inservice_problems",
+   "code": "SER",
+   "label": "minor in-service problems"
+  },
+  "mooring_failure": {
+   "key": "mooring_failure",
+   "code": "MOF",
+   "label": "mooring failure"
+  },
+  "no_immediate_effect": {
+   "key": "no_immediate_effect",
+   "code": "NON",
+   "label": "no immediate effect"
+  },
+  "no_output": {
+   "key": "no_output",
+   "code": "NOO",
+   "label": "no output"
+  },
+  "noise": {
+   "key": "noise",
+   "code": "NOI",
+   "label": "noise"
+  },
+  "other_failure_mode": {
+   "key": "other_failure_mode",
+   "code": "OTH",
+   "label": "other failure mode"
+  },
+  "overheating": {
+   "key": "overheating",
+   "code": "OHE",
+   "label": "overheating"
+  },
+  "parameter_deviation": {
+   "key": "parameter_deviation",
+   "code": "PDE",
+   "label": "parameter deviation"
+  },
+  "plugged_or_choked": {
+   "key": "plugged_or_choked",
+   "code": "PLU",
+   "label": "plugged or choked"
+  },
+  "power_or_signal_transmission_failure": {
+   "key": "power_or_signal_transmission_failure",
+   "code": "PTF",
+   "label": "power or signal transmission failure"
+  },
+  "slippage": {
+   "key": "slippage",
+   "code": "SLP",
+   "label": "slippage"
+  },
+  "sludge_build_up": {
+   "key": "sludge_build_up",
+   "code": "SBU",
+   "label": "sludge build up"
+  },
+  "spurious_high_level_alarm": {
+   "key": "spurious_high_level_alarm",
+   "code": "SHH",
+   "label": "spurious high level alarm"
+  },
+  "spurious_low_level_alarm": {
+   "key": "spurious_low_level_alarm",
+   "code": "SLL",
+   "label": "spurious low level alarm"
+  },
+  "spurious_operation": {
+   "key": "spurious_operation",
+   "code": "SPO",
+   "label": "spurious operation"
+  },
+  "spurious_stop": {
+   "key": "spurious_stop",
+   "code": "UST",
+   "label": "spurious stop"
+  },
+  "structural_deficiency": {
+   "key": "structural_deficiency",
+   "code": "STD",
+   "label": "structural deficiency"
+  },
+  "unknown_failure_mode": {
+   "key": "unknown_failure_mode",
+   "code": "UNK",
+   "label": "unknown failure mode"
+  },
+  "vibration": {
+   "key": "vibration",
+   "code": "VIB",
+   "label": "vibration"
+  },
+  "very_low_output": {
+   "key": "very_low_output",
+   "code": "VLO",
+   "label": "very low output"
+  }
+ },
+ "mechanisms": {
+  "BlockageOrPlugged": {
+   "key": "BlockageOrPlugged",
+   "label": "Blockage or plugged",
+   "type_key": "external_influence_failure_mechanism",
+   "type": "External influence failure mechanism"
+  },
+  "Breakage": {
+   "key": "Breakage",
+   "label": "Breakage",
+   "type_key": "material_failure_mechanism",
+   "type": "Material failure mechanism"
+  },
+  "Burst": {
+   "key": "Burst",
+   "label": "Burst",
+   "type_key": "material_failure_mechanism",
+   "type": "Material failure mechanism"
+  },
+  "Cavitation": {
+   "key": "Cavitation",
+   "label": "Cavitation",
+   "type_key": "material_failure_mechanism",
+   "type": "Material failure mechanism"
+  },
+  "ClearanceOrAlignment": {
+   "key": "ClearanceOrAlignment",
+   "label": "Clearance or alignment",
+   "type_key": "mechanical_failure_mechanism",
+   "type": "Mechanical failure mechanism"
+  },
+  "CombinedCauses": {
+   "key": "CombinedCauses",
+   "label": "Combined causes",
+   "type_key": "miscellaneous_failure_mechanism",
+   "type": "Miscellaneous failure mechanism"
+  },
+  "CommonCauseOrCommonMode": {
+   "key": "CommonCauseOrCommonMode",
+   "label": "Common cause or common mode",
+   "type_key": "instrument_failure_mechanism",
+   "type": "Instrument failure mechanism"
+  },
+  "Contamination": {
+   "key": "Contamination",
+   "label": "Contamination",
+   "type_key": "external_influence_failure_mechanism",
+   "type": "External influence failure mechanism"
+  },
+  "Control": {
+   "key": "Control",
+   "label": "Control",
+   "type_key": "instrument_failure_mechanism",
+   "type": "Instrument failure mechanism"
+  },
+  "Corrosion": {
+   "key": "Corrosion",
+   "label": "Corrosion",
+   "type_key": "material_failure_mechanism",
+   "type": "Material failure mechanism"
+  },
+  "Deformation": {
+   "key": "Deformation",
+   "label": "Deformation",
+   "type_key": "mechanical_failure_mechanism",
+   "type": "Mechanical failure mechanism"
+  },
+  "EarthOrIsolationFault": {
+   "key": "EarthOrIsolationFault",
+   "label": "Earth or isolation fault",
+   "type_key": "electrical_failure_mechanism",
+   "type": "Electrical failure mechanism"
+  },
+  "Erosion": {
+   "key": "Erosion",
+   "label": "Erosion",
+   "type_key": "material_failure_mechanism",
+   "type": "Material failure mechanism"
+  },
+  "Fatigue": {
+   "key": "Fatigue",
+   "label": "Fatigue",
+   "type_key": "material_failure_mechanism",
+   "type": "Material failure mechanism"
+  },
+  "FaultyPowerOrVoltage": {
+   "key": "FaultyPowerOrVoltage",
+   "label": "Faulty power or voltage",
+   "type_key": "electrical_failure_mechanism",
+   "type": "Electrical failure mechanism"
+  },
+  "FaultySignalOrIndicationOrAlarm": {
+   "key": "FaultySignalOrIndicationOrAlarm",
+   "label": "Faulty signal or indication or alarm",
+   "type_key": "instrument_failure_mechanism",
+   "type": "Instrument failure mechanism"
+  },
+  "GeneralElectrical": {
+   "key": "GeneralElectrical",
+   "label": "General electrical",
+   "type_key": "electrical_failure_mechanism",
+   "type": "Electrical failure mechanism"
+  },
+  "GeneralExternalInfluence": {
+   "key": "GeneralExternalInfluence",
+   "label": "General external influence",
+   "type_key": "external_influence_failure_mechanism",
+   "type": "External influence failure mechanism"
+  },
+  "GeneralInstrument": {
+   "key": "GeneralInstrument",
+   "label": "General instrument",
+   "type_key": "instrument_failure_mechanism",
+   "type": "Instrument failure mechanism"
+  },
+  "GeneralMaterial": {
+   "key": "GeneralMaterial",
+   "label": "General material",
+   "type_key": "material_failure_mechanism",
+   "type": "Material failure mechanism"
+  },
+  "GeneralMechanical": {
+   "key": "GeneralMechanical",
+   "label": "General mechanical",
+   "type_key": "mechanical_failure_mechanism",
+   "type": "Mechanical failure mechanism"
+  },
+  "GeneralMiscellaneous": {
+   "key": "GeneralMiscellaneous",
+   "label": "General miscellaneous",
+   "type_key": "miscellaneous_failure_mechanism",
+   "type": "Miscellaneous failure mechanism"
+  },
+  "Leakage": {
+   "key": "Leakage",
+   "label": "Leakage",
+   "type_key": "mechanical_failure_mechanism",
+   "type": "Mechanical failure mechanism"
+  },
+  "Looseness": {
+   "key": "Looseness",
+   "label": "Looseness",
+   "type_key": "mechanical_failure_mechanism",
+   "type": "Mechanical failure mechanism"
+  },
+  "MiscellaneousExternalnfluences": {
+   "key": "MiscellaneousExternalnfluences",
+   "label": "Miscellaneous external influences",
+   "type_key": "external_influence_failure_mechanism",
+   "type": "External influence failure mechanism"
+  },
+  "NoCauseFound": {
+   "key": "NoCauseFound",
+   "label": "No cause found",
+   "type_key": "miscellaneous_failure_mechanism",
+   "type": "Miscellaneous failure mechanism"
+  },
+  "NoPowerOrVoltage": {
+   "key": "NoPowerOrVoltage",
+   "label": "No power or voltage",
+   "type_key": "electrical_failure_mechanism",
+   "type": "Electrical failure mechanism"
+  },
+  "NoSignalOrIndicationOrAlarm": {
+   "key": "NoSignalOrIndicationOrAlarm",
+   "label": "No signal or indication or alarm",
+   "type_key": "instrument_failure_mechanism",
+   "type": "Instrument failure mechanism"
+  },
+  "OpenCircuit": {
+   "key": "OpenCircuit",
+   "label": "Open circuit",
+   "type_key": "electrical_failure_mechanism",
+   "type": "Electrical failure mechanism"
+  },
+  "Other": {
+   "key": "Other",
+   "label": "Other",
+   "type_key": "miscellaneous_failure_mechanism",
+   "type": "Miscellaneous failure mechanism"
+  },
+  "OutOfAdjustment": {
+   "key": "OutOfAdjustment",
+   "label": "Out of adjustment",
+   "type_key": "instrument_failure_mechanism",
+   "type": "Instrument failure mechanism"
+  },
+  "Overheating": {
+   "key": "Overheating",
+   "label": "Overheating",
+   "type_key": "material_failure_mechanism",
+   "type": "Material failure mechanism"
+  },
+  "ShortCircuiting": {
+   "key": "ShortCircuiting",
+   "label": "Short circuiting",
+   "type_key": "electrical_failure_mechanism",
+   "type": "Electrical failure mechanism"
+  },
+  "SoftwareError": {
+   "key": "SoftwareError",
+   "label": "Software error",
+   "type_key": "instrument_failure_mechanism",
+   "type": "Instrument failure mechanism"
+  },
+  "Sticking": {
+   "key": "Sticking",
+   "label": "Sticking",
+   "type_key": "mechanical_failure_mechanism",
+   "type": "Mechanical failure mechanism"
+  },
+  "Unknown": {
+   "key": "Unknown",
+   "label": "Unknown",
+   "type_key": "miscellaneous_failure_mechanism",
+   "type": "Miscellaneous failure mechanism"
+  },
+  "Vibration": {
+   "key": "Vibration",
+   "label": "Vibration",
+   "type_key": "mechanical_failure_mechanism",
+   "type": "Mechanical failure mechanism"
+  },
+  "Wear": {
+   "key": "Wear",
+   "label": "Wear",
+   "type_key": "material_failure_mechanism",
+   "type": "Material failure mechanism"
+  }
+ },
+ "detection_methods": {
+  "casual_observation": {
+   "key": "casual_observation",
+   "label": "Casual observation"
+  },
+  "continuous_condition_monitoring": {
+   "key": "continuous_condition_monitoring",
+   "label": "Continuous condition monitoring"
+  },
+  "corrective_maintenance": {
+   "key": "corrective_maintenance",
+   "label": "Corrective maintenance"
+  },
+  "functional_testing": {
+   "key": "functional_testing",
+   "label": "Functional testing"
+  },
+  "inspection": {
+   "key": "inspection",
+   "label": "Inspection"
+  },
+  "on_demand_activity": {
+   "key": "on_demand_activity",
+   "label": "On demand activity"
+  },
+  "other_method": {
+   "key": "other_method",
+   "label": "Other method"
+  },
+  "periodic_condition_monitoring": {
+   "key": "periodic_condition_monitoring",
+   "label": "Periodic condition monitoring"
+  },
+  "periodic_maintenance": {
+   "key": "periodic_maintenance",
+   "label": "Periodic maintenance"
+  },
+  "pressure_testing": {
+   "key": "pressure_testing",
+   "label": "Pressure testing"
+  },
+  "production_interference": {
+   "key": "production_interference",
+   "label": "Production interference"
+  }
+ },
+ "activities": {
+  "Adjust": {
+   "key": "Adjust",
+   "label": "Adjust",
+   "note": "bringing any out-of-tolerance condition into tolerance",
+   "usage": "typically used in corrective and preventative maintenance"
+  },
+  "Check": {
+   "key": "Check",
+   "label": "Check",
+   "note": "The cause of failure investigated, but no maintenance action is performed, or action is deferred. Able to regain function by simple actions, e.g. restart or resetting etc. Particularly relevant for functional failures, e.g. fire and gas detectors, subsea equipment. check includes both when a failure cause was revealed but maintenance action was considered either not necessary or not possible to carry out and where no failure cause circumstances could be found",
+   "usage": "typically used in corrective maintenance"
+  },
+  "CombinationMaintenanceActivity": {
+   "key": "CombinationMaintenanceActivity",
+   "label": "Combination maintenance activity",
+   "note": "Several maintenance activities are included",
+   "usage": "Typically used in corrective and preventative maintenance. If one activity dominates, this may alternatively be recorded"
+  },
+  "Inspection": {
+   "key": "Inspection",
+   "label": "Inspection",
+   "note": "periodic inspection/check: a careful scrutiny of an item carried out with or without dismantling, normally by use of senses",
+   "usage": "Typically used in preventative maintenance. All types of general check. Includes minor servicing as part of the inspection task"
+  },
+  "Modify": {
+   "key": "Modify",
+   "label": "Modify",
+   "note": "Replace, renew or change the item, or a part of it, with an item/part of a different type, make, material or design",
+   "usage": "Typically used in preventative maintenance. Such as install a filter with a smaller mesh diameter, replace a lubrication oil pump with another type, reconfiguration etc."
+  },
+  "OtherMaintenanceActivity": {
+   "key": "OtherMaintenanceActivity",
+   "label": "Other maintenance activity",
+   "note": "",
+   "usage": ""
+  },
+  "Overhaul": {
+   "key": "Overhaul",
+   "label": "Overhaul",
+   "note": "Major overhaul",
+   "usage": "Typically used in preventative and corrective maintenance. Comprehensive inspection/ overhaul with extensive disassembly and replacement of items as specified or required"
+  },
+  "Refit": {
+   "key": "Refit",
+   "label": "Refit",
+   "note": "minor repair/ servicing activity to bring back an item to an acceptable appearance, internal and external",
+   "usage": "Typically used in corrective and preventative maintenance. "
+  },
+  "Repair": {
+   "key": "Repair",
+   "label": "Repair",
+   "note": "Manual maintenance action performed to restore an item to its original appearance or state",
+   "usage": "Typically used in corrective maintenance."
+  },
+  "Replace": {
+   "key": "Replace",
+   "label": "Replace",
+   "note": "Replacement of the item by a new or refurbished item of the same type and make",
+   "usage": "Typically used in preventative and corrective maintenance. E.g. replacement of a worn-out bearing"
+  },
+  "Service": {
+   "key": "Service",
+   "label": "Service",
+   "note": "Periodic service tasks. Normally no dismantling of the item",
+   "usage": "Typically used in preventative maintenance. "
+  },
+  "Test": {
+   "key": "Test",
+   "label": "Test",
+   "note": "Periodic test of function or performance",
+   "usage": "Typically used in preventative maintenance. e.g. function test of gas detector, accuracy test of flow meter"
+  }
+ },
+ "terms": {
+  "FailureMode": {
+   "label": "failure mode",
+   "definition": "manner in which failure occurs"
+  },
+  "FailureCause": {
+   "label": "failure cause",
+   "definition": "set of circumstances that leads to failure"
+  },
+  "FailureMechanism": {
+   "label": "failure mechanism",
+   "definition": "process that leads to failure"
+  },
+  "FailureImpact": {
+   "label": "failure impact",
+   "definition": "effect of a failure on an equipment's function(s) or on the plant"
+  },
+  "DetectionMethod": {
+   "label": "detection method",
+   "definition": "method or activity by which a failure is discovered"
+  },
+  "CriticalFailure": {
+   "label": "critical failure",
+   "definition": "failure of an equipment unit that causes an immediate cessation of the ability to perform a required function"
+  },
+  "DegradedFailure": {
+   "label": "degraded failure",
+   "definition": "failure that does not cease the fundamental function(s), but compromises one or several functions"
+  },
+  "IncipientFailure": {
+   "label": "incipient failure",
+   "definition": "imperfection in the state or condition of an item so that a degraded or critical failure might (or might not) eventually be the expected result if corrective action is taken "
+  },
+  "HiddenFailure": {
+   "label": "hidden failure",
+   "definition": "failure that is not immediately evident to operations and maintenance personnel"
+  },
+  "MaintainableItem": {
+   "label": "maintainable item",
+   "definition": "item that constitutes a part or an assembly of parts that is normally the lowest level in the equipment hierarchy during maintenance "
+  },
+  "EquipmentClass": {
+   "label": "equipment class",
+   "definition": "class of similar type of equipment units"
+  },
+  "EquipmentType": {
+   "label": "equipment type",
+   "definition": "particular feature of the design which is significantly different from the other design(s) within the same equipment class"
+  },
+  "TagNumber": {
+   "label": "tag number",
+   "definition": "unique code that identifies the equipment function and its physical location"
+  },
+  "RequiredFunction": {
+   "label": "required function",
+   "definition": "function or combination of functions of an item that is considered necessary to provide a given service"
+  },
+  "MeanTimeToFailure": {
+   "label": "mean time to failure",
+   "definition": "expected time before the item fails"
+  },
+  "Downtime": {
+   "label": "downtime",
+   "definition": "time interval during which an item is in a down state "
+  },
+  "SubUnit": {
+   "label": "subunit",
+   "definition": "assembly of items that provides a specific function that is required for the equipment unit within the main boundary to achieve its intended performance"
+  }
+ },
+ "shapes": [
+  {
+   "name": "FailureModeAllowedForEquipmentClassShape",
+   "label": "Failure mode allowed for equipment class shape",
+   "message": "The ISO 14224 failure mode code is not allowed for the ISO 14224 equipment class recorded for this event or record."
+  },
+  {
+   "name": "FailureModeRecordHasEquipmentClassShape",
+   "label": "Failure mode record has equipment class shape",
+   "message": "A record with i14224:hasFailureMode should also identify an ISO 14224 equipment class, either directly with i14224:hasEquipmentClass or through i14224:hasFailedEquipment and rdf:type."
+  }
+ ],
+ "unresolved_types": [],
+ "sources": [
+  "i14224_appendixB.ttl",
+  "i14224_appendixB_allowed_failure_modes.ttl",
+  "i14224_failure_mode_validation_shapes.ttl",
+  "i14224_skos_clause3.ttl",
+  "iso14224_skos_AppendixA.ttl"
+ ]
+}

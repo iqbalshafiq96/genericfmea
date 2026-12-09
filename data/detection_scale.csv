@@ -1,0 +1,12 @@
+detection_method,score,description
+continuous_condition_monitoring,2,Online monitoring with alarm gives early warning
+periodic_condition_monitoring,4,Route-based condition monitoring detects degradation
+pressure_testing,4,Scheduled pressure test reveals leakage or weakness
+functional_testing,5,Proof or function test reveals hidden failure at test interval
+inspection,5,Scheduled inspection detects degradation by senses or NDT
+periodic_maintenance,6,Found during scheduled preventive maintenance
+casual_observation,7,Noticed by operators or field rounds only
+other_method,8,Other or undefined detection method
+on_demand_activity,8,Revealed only when the item is called upon
+corrective_maintenance,9,Found while repairing another fault
+production_interference,10,Revealed by trip or loss of production

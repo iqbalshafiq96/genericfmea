@@ -1,0 +1,11 @@
+min_hrs,max_hrs,score,description
+0,0.01,1,No production impact
+0.01,1,2,Negligible – under 1 h
+1,4,3,Minor – up to 4 h
+4,8,4,Up to one shift
+8,24,5,Up to one day
+24,72,6,1 to 3 days
+72,168,7,3 days to 1 week
+168,336,8,1 to 2 weeks
+336,720,9,2 weeks to 1 month
+720,1000000,10,More than 1 month
